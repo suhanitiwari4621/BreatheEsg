@@ -1,0 +1,1 @@
+See architecture and data model decisions for multi-tenancy, normalization, and auditability.

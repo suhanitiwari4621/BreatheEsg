@@ -1,0 +1,3 @@
+Employee ID,Trip Type,Origin Airport,Destination Airport,Cabin Class,Distance KM
+EMP-1001,Flight,DEL,BOM,Economy,
+EMP-1002,Flight,JFK,LHR,Business,5540
